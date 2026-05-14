@@ -57,7 +57,7 @@ function Login() {
 
             toast.success("Login Successful");
 
-            navigate("/");
+         window.location.href = "/";
 
         } catch (error) {
 
